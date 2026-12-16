@@ -1,6 +1,6 @@
 ---
 name: clear-writing
-description: Write or revise clear explanations, everyday prose, work reports, proposals, tutorials, and technical handoffs including commit and PR descriptions. Use when drafting these deliverables or when the user asks for clearer, plainer, easier-to-understand writing. Preserve creative voice in stories and marketing copy. Do not rewrite verbatim quotations, exact translations, code, or machine-readable output unless requested.
+description: Write or revise documents and messages meant for other readers: specs, plans, handoffs, reports, proposals, tutorials, and messages to PMs, colleagues, or other companies. Use when the user asks to write a spec, turn notes into a document, write a handoff, draft a message to someone, or make writing clearer or plainer (for example 「寫規格」「整理成文件」「寫交接」「給 X 的訊息」「寫清楚一點」「更白話」). Do not use for commit messages or PR descriptions; follow the repository's conventions for those. Preserve creative voice in stories and marketing copy. Do not rewrite verbatim quotations, exact translations, code, or machine-readable output unless requested.
 ---
 
 # Clear Writing
@@ -20,7 +20,17 @@ Use ASD-STE100-inspired clarity principles to reduce the reader's effort without
 2. Identify the main message and the facts that support it. Preserve conditions, exceptions, uncertainty, and causal relationships. Do not invent missing facts to make the prose sound complete.
 3. Choose a structure that fits the purpose. For an explanation, answer first and then explain why or give an example. For a procedure, state prerequisites and place warnings before the affected action. For creative writing, preserve the narrative structure.
 4. Draft or revise using the rules below. Read [examples](references/examples.md) only when examples for the selected writing type would help.
-5. Check the result for changed meaning, inconsistent terms, unsupported certainty, and unnecessary repetition. Deliver the requested text without an unsolicited editing report. Include a short explanation of changes only when requested or useful.
+5. Check the result against the Definition of Done below. Deliver the requested text without an unsolicited editing report. Include a short explanation of changes only when requested or useful.
+
+## Definition of Done
+
+Deliver only when every item holds:
+
+- The main message or conclusion is in the first paragraph.
+- Meaning is unchanged: no added certainty, no dropped conditions or exceptions, no unnecessary repetition.
+- Each concept uses one term throughout. When the user or project defines wording rules (for example 訊息 not 信息, 預設 not 默認), follow them.
+- Numbers, file names, commands, and versions match their source. Anything not verified is marked as inference or pending.
+- Unfinished items and open questions are listed at the end. Omit the list when there are none.
 
 ## Writing Rules
 
@@ -38,8 +48,7 @@ Use ASD-STE100-inspired clarity principles to reduce the reader's effort without
 - **Everyday explanation:** answer the actual question, then add only the context and examples the reader needs. Do not force a report template onto a simple answer.
 - **Report or proposal:** state the result or proposal, explain its basis, and identify decisions or next actions when relevant. Distinguish actual outcomes from forecasts.
 - **Tutorial or procedure:** give executable steps in order. Usually use one action per step; keep simultaneous actions together when separating them would change the procedure. Include observable outcomes when available.
-- **Commit:** describe the specific problem or change. Add the reason and actual validation when useful or required by the repository. Scale length to the change.
-- **PR or technical handoff:** describe the final behavior, rationale, validation, and material limitations. Follow the repository template. Use verified file locations and evidence; never invent test runs or deployment status. When source access is unavailable, label the result as a draft based on supplied information.
+- **Technical handoff or spec:** describe the final behavior, rationale, validation, and material limitations. Follow the repository template. Use verified file locations and evidence; never invent test runs or deployment status. When source access is unavailable, label the result as a draft based on supplied information.
 - **Creative writing:** improve accidental ambiguity and awkward wording while preserving intentional ambiguity and style. Do not flatten all sentences into commands or remove deliberate repetition.
 
 ## Sources and Boundaries
@@ -49,4 +58,4 @@ These principles are adapted from ASD-STE100, not a reproduction of its full rul
 - [Official FAQ](https://www.asd-ste100.org/STE_faq.html)
 - [Request the official standard](https://www.asd-ste100.org/STE_downloads.html)
 
-Evidence reporting for commits and PRs is an additional engineering practice, not a claim about STE requirements. For formal English STE compliance, consult the requested official edition and its dictionary; this skill alone cannot certify compliance.
+Evidence reporting in handoffs is an additional engineering practice, not a claim about STE requirements. For formal English STE compliance, consult the requested official edition and its dictionary; this skill alone cannot certify compliance.
