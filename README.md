@@ -21,6 +21,7 @@ shared/       供多個 Skill 或 MCP 共用的規則、schema 與測試資料
 | [`shioaji`](skills/shioaji/) | 永豐 Shioaji API 的行情、委託、帳務與串流操作 |
 | [`focused-test-generation`](skills/focused-test-generation/) | 小型專案、跨語言的聚焦式測試生成與需求—測試結果追蹤 |
 | [`resource-aware-development`](skills/resource-aware-development/) | 日常功能開發與效能改善兼顧資源效率、可靠性、實測與維護成本 |
+| [`subagent-model`](skills/subagent-model/) | Claude Code 開子代理前先問要用哪個模型，並依工作性質附上建議 |
 
 ## 如何使用
 
